@@ -1,0 +1,74 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #fdfcf7;
+  z-index: 100;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.canvasHost {
+  position: absolute;
+  inset: 0;
+}
+.topBar {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.small {
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+.result {
+  font-weight: 600;
+  color: #2a9d8f;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+.controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  display: flex;
+  justify-content: space-between;
+  padding: 0 16px;
+  pointer-events: none;
+}
+.dpad {
+  display: flex;
+  gap: 12px;
+}
+.btn {
+  pointer-events: auto;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(43, 45, 66, 0.22);
+  color: #2b2d42;
+  font-size: 28px;
+  touch-action: none;
+}
+.btn:active {
+  background: rgba(43, 45, 66, 0.4);
+}
+.jump {
+  width: 84px;
+  height: 84px;
+  background: rgba(58, 134, 255, 0.3);
+}
+@media (hover: hover) and (pointer: fine) {
+  .controls {
+    opacity: 0.5;
+  }
+}
